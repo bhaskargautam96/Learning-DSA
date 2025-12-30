@@ -9,7 +9,7 @@ const removeDuplicates = (arr) => {
       arr[x] = arr[i];
     }
   }
-  return arr;
+  return x+1;
 };
 
 console.log(removeDuplicates(array));
